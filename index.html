@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhairya Chopra</title>
+<meta name="claude:search" content="A personal portfolio website for a math and computer science student, laid out like lecture notes where each project is a theorem with its proof. It opens on a live, colourful plot of a complex function that bends around the cursor. Each project has app screenshots and a one-tap toy: snap a poster, fix a karaoke queue, guess the higher course average, wipe between a highway video and the cars a model found in it, and clean up a pixel-art lawn.">
+<meta name="description" content="Dhairya Chopra: Computer Science (AI) and Mathematics at UBC. Projects, experience and skills.">
+<meta name="theme-color" content="#0f1014">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff3d7f'/%3E%3Cstop offset='.5' stop-color='%23ffc531'/%3E%3Cstop offset='1' stop-color='%2300b3ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-style='italic' font-size='17' text-anchor='middle' fill='%23111'%3Ed%CF%87%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" id="css-fonts" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400;1,600&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="preload" as="style" id="css-math" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400;1,600&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top" aria-label="Sections">
+  <a class="mark" href="#top"><span class="m-i">d</span>χ</a>
+  <div class="links">
+    <a href="#work">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="plane" id="plane">
+    <canvas id="dc" aria-label="Live domain-colouring plot of a complex function. Each colour is the angle of f(z); rings mark its size. A zero follows your cursor."></canvas>
+  </div>
+  <div class="card">
+    <p class="kicker">Computer Science (AI) + Mathematics, University of British Columbia</p>
+    <h1>Dhairya Chopra</h1>
+    <p class="lede">I build software that real people use: an AI app that turns event posters into calendar events, a karaoke queue that ran a 70-person club night, and Python tooling for climate scientists on supercomputers.</p>
+    <div class="cta">
+      <a class="btn solid" href="#projects">See the projects</a>
+      <a class="btn" href="https://github.com/GGBoss101">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/dhairya-chopra-45a028284">LinkedIn</a>
+    </div>
+  </div>
+  <div class="hint" id="hint">
+    <p class="say"><b>A live graph of this formula,</b> drawn by your graphics card. <span class="more">Swirls are where it hits zero or infinity.</span></p>
+    <p class="fz" id="fz">f(z) = (z − c) ∏(z − aₖ) / ∏(z − bₖ)</p>
+    <p class="c"><i>c</i> = <span id="fc">0.30 + 0.10<i>i</i></span><span class="mouse">, your cursor</span></p>
+    <p class="do"><span class="mouse">Move to bend it. Click to add a swirl.</span><span class="touch">Tap to add a swirl.</span></p>
+  </div>
+</header>
+
+<section class="band figs" aria-label="Highlights">
+  <div class="fig-row">
+    <div><b>317</b><span>pytest and Jest tests on Polo</span></div>
+    <div><b>73</b><span>songs queued by about 70 guests at a live Karole event</span></div>
+    <div><b>2.25×</b><span>as many events placed within 300 m when Polo's LLM expands the venue name</span></div>
+    <div><b>86.8%</b><span>CGPA, double major in CS and Math</span></div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap two">
+    <figure class="me"><img src="assets/me.jpg" alt="Portrait of Dhairya Chopra" width="480" height="480"></figure>
+    <div>
+      <h2><span class="env">Definition.</span> Dhairya</h2>
+      <p>A student at UBC doing a double major in Computer Science (AI option) and Mathematics, graduating May 2028. I like problems where the maths and the product meet: geocoding a messy poster, making a queue fair, finding the cars in a video nobody labelled.</p>
+      <p>I tend to ship the whole thing, from the model pipeline to the phone screen to the CI that keeps it honest, and then put it in front of real users.</p>
+      <dl class="edu">
+        <div><dt>University of British Columbia</dt><dd>B.Sc. Computer Science (AI option) and Mathematics · CGPA 86.8% · expected May 2028</dd><dd class="sub">Computer Vision, Machine Learning, Software Engineering, Formal Logic</dd></div>
+        <div><dt>Cambridge International A Levels</dt><dd>Physics A*, Mathematics A*, Computer Science A*, IPQ A*, Further Mathematics A · 2021 to 2023</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="work">
+  <div class="wrap">
+    <h2 class="sec">Experience</h2>
+    <article class="job two">
+      <div>
+        <p class="when">May to August 2026</p>
+        <h3>Full-time Project Assistant, Computational Climate Lab</h3>
+        <p class="org">UBC Department of Geography</p>
+        <ul>
+          <li>Developed and maintained <code>climate_lib</code>, a Python library for climate data analysis and for reading Earth system model output.</li>
+          <li>Automated Sphinx documentation and semantic versioning with GitHub Actions CI/CD, so every release is reproducible and documented.</li>
+          <li>Analysed large scientific datasets and ran Earth system model workflows on UBC's Sockeye and DRAC's Fir HPC clusters, in Python and Bash on Linux.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>Sphinx</span><span>GitHub Actions</span><span>HPC</span><span>Bash</span></p>
+      </div>
+      <figure class="browser shot"><div class="bar"><i></i><i></i><i></i><span>climate_lib documentation</span></div><img src="assets/climate-docs.jpg" alt="The climate_lib Sphinx documentation site listing its cesm, compute, constants, plotting and utils modules" loading="lazy"></figure>
+    </article>
+    <article class="job lead">
+      <div>
+        <p class="when">2025 to now</p>
+        <h3>Statistics Executive, Pickup UBC</h3>
+        <p class="org">Campus cleanup club</p>
+        <p>I run the club's numbers and help organise weekly campus cleanups.</p>
+      </div>
+      <div class="fig-row small">
+        <div><b>34</b><span>cleanups</span></div>
+        <div><b>313</b><span>attendees</span></div>
+        <div><b>918 lb</b><span>of trash collected</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2 class="sec">Projects</h2>
+    <p class="intro">Each one is written as a theorem: the claim, then how I proved it.</p>
+
+    <article class="thm" id="polo">
+      <header>
+        <p class="env">Theorem 1 <span>(Polo, AI event discovery)</span></p>
+        <p class="claim">Any event poster on campus can become a calendar event, and a pin on everyone's map, from one photo.</p>
+        <p class="meta">Founder and solo developer · September 2026 to now · <a href="https://poloevents.app/">poloevents.app</a></p>
+      </header>
+      <div class="two wide">
+        <div class="proof">
+          <p class="env">Proof.</p>
+          <ul>
+            <li>Built a cross-platform mobile and web app in React Native, Expo and TypeScript that turns poster photos into events on a shared live map, with proximity-limited push alerts. Launching at UBC Vancouver.</li>
+            <li>Engineered a Python multimodal LLM pipeline that extracts structured events, infers missing years and time zones, and fails over to backup models.</li>
+            <li>Geocodes LLM-expanded building codes through OpenStreetMap, with campus geofencing.</li>
+            <li>Wrote 317 pytest and Jest tests, which caught and fixed a time zone bug. <span class="qed">∎</span></li>
+          </ul>
+          <div class="bench">
+            <p class="bh">Events placed within 300 m of the true venue, out of 36 across 6 universities and city venues</p>
+            <div class="brow"><span>LLM-expanded names</span><div class="track"><i style="width:50%"></i></div><b>18 / 36</b></div>
+            <div class="brow"><span>Raw poster text</span><div class="track"><i class="q" style="width:22.2%"></i></div><b>8 / 36</b></div>
+          </div>
+          <p class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>Python</span><span>FastAPI</span><span>LLM APIs</span><span>OpenStreetMap</span></p>
+        </div>
+        <div class="gallery polo-g">
+          <figure class="browser shot big"><div class="bar"><i></i><i></i><i></i><span>poloevents.app</span></div><img src="assets/polo-site.jpg" alt="Polo's website: snap any poster and it's in your calendar and on everyone's map" loading="lazy"></figure>
+          <div class="phones">
+            <figure class="phone shot"><img src="assets/polo-screen-check.webp" alt="Polo's check-the-details screen after reading a poster" loading="lazy"></figure>
+            <figure class="phone shot"><img src="assets/polo-screen-explore.webp" alt="Polo's campus map with event pins near you" loading="lazy"></figure>
+            <figure class="phone shot"><img src="assets/polo-screen-home.webp" alt="Polo's home screen" loading="lazy"></figure>
+          </div>
+        </div>
+      </div>
+      <div class="toy snap" id="snap">
+        <div class="snap-cam">
+          <img src="assets/polo-poster.webp" alt="Sample poster: Late-Night Pancake Social, Thursday December 10, 7 to 10 PM, AMS Student Nest" width="560" height="770">
+          <i class="flash"></i>
+        </div>
+        <div class="snap-side">
+          <h4>Snap the poster</h4>
+          <dl class="ticket" aria-live="polite">
+            <div><dt>What</dt><dd>Late-Night Pancake Social</dd></div>
+            <div><dt>When</dt><dd>Thu, Dec 10, 2026, 7 to 10 PM</dd></div>
+            <div><dt>Where</dt><dd>AMS Student Nest</dd></div>
+            <div><dt>Host</dt><dd>Night Owls Society, free</dd></div>
+          </dl>
+          <button type="button" class="go" id="snap-go">Take the photo</button>
+          <p class="note">A replay using Polo's sample poster, not a live call to the model.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="thm" id="karole">
+      <header>
+        <p class="env">Theorem 2 <span>(Project Karole, live karaoke queue)</span></p>
+        <p class="claim">A room of 70 people can share one karaoke screen fairly, from their phones, without one person hogging the mic.</p>
+        <p class="meta">UBC Anime Club · October 2026 · <a href="https://karaoke.ubcani.com/">karaoke.ubcani.com</a> · <a href="https://github.com/GGBoss101/ubcani-project-karole">source</a></p>
+      </header>
+      <div class="two wide flip">
+        <div class="gallery karole-g">
+          <figure class="phone shot"><img src="assets/karole-playlist.jpg" alt="Karole's live playlist with the song now singing and who's next" loading="lazy"></figure>
+          <div class="stackshots">
+            <figure class="browser shot"><div class="bar"><i></i><i></i><i></i><span>karaoke.ubcani.com</span></div><img src="assets/karole-live.jpg" alt="Karole's add-a-song page with the up-next queue" loading="lazy"></figure>
+            <figure class="browser shot"><div class="bar"><i></i><i></i><i></i><span>admin</span></div><img src="assets/karole-admin.jpg" alt="Karole's admin controls: play, skip and queue settings" loading="lazy"></figure>
+          </div>
+        </div>
+        <div class="proof">
+          <p class="env">Proof.</p>
+          <ul>
+            <li>Built the mobile-first Next.js frontend and extended a teammate's FastAPI and MongoDB backend into a full queue app. At a live club event about 70 guests queued 73 songs from their phones.</li>
+            <li>Designed a fairness queue with escalating per-singer waits, and name merging that never replays a sung song.</li>
+            <li>Made the controls concurrency-safe across devices, with live wait-time estimates.</li>
+            <li>Built Chrome and Firefox extensions that drive YouTube playback, with layered fallbacks when video data fails to load. <span class="qed">∎</span></li>
+          </ul>
+          <p class="tags"><span>Next.js</span><span>FastAPI</span><span>MongoDB</span><span>Browser extensions</span></p>
+        </div>
+      </div>
+      <div class="toy fq" id="fq">
+        <div>
+          <h4>Aiko adds three songs before anyone else gets one in</h4>
+          <div class="seg" role="group" aria-label="Queue type">
+            <button type="button" data-q="fifo" aria-pressed="true">Normal queue</button>
+            <button type="button" data-q="fair" aria-pressed="false">Karole's queue</button>
+          </div>
+          <p class="say" id="fq-say" aria-live="polite"></p>
+        </div>
+        <ol id="fq-list"></ol>
+      </div>
+    </article>
+
+    <article class="thm" id="insight">
+      <header>
+        <p class="env">Theorem 3 <span>(Insight UBC, course and room explorer)</span></p>
+        <p class="claim">Ten years of UBC course and room data can be queried by clicking, with no query language to learn.</p>
+        <p class="meta">Team of 2, frontend · September to December 2025</p>
+      </header>
+      <div class="two wide">
+        <div class="proof">
+          <p class="env">Proof.</p>
+          <ul>
+            <li>Built the frontend of a TypeScript web app that visualises a decade of UBC course and room data.</li>
+            <li>Engineered a filter builder that compiles UI selections into a custom SQL-like JSON query language, with nested AND/OR logic, wildcards, multi-key sorting, and GROUP BY aggregations (AVG, SUM, MIN, MAX, COUNT).</li>
+            <li>Wrote 48 test cases covering every query-language feature, for both valid and invalid queries. <span class="qed">∎</span></li>
+          </ul>
+          <p class="tags"><span>TypeScript</span><span>React</span><span>Query compilers</span></p>
+        </div>
+        <div class="toy quiz" id="quiz">
+          <h4 id="qz-q">Which course has the higher average?</h4>
+          <div class="qz-pair" id="qz-pair"></div>
+          <div class="qz-foot"><p id="qz-say" aria-live="polite">Take a guess.</p><button type="button" class="go" id="qz-next" hidden>Next pair</button></div>
+          <details><summary>See the query behind this</summary><pre id="qz-out"></pre></details>
+          <p class="note">Mean of section averages, 2007 to 2016, from the project's UBC dataset.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="thm" id="rpca">
+      <header>
+        <p class="env">Theorem 4 <span>(Car image background filter)</span></p>
+        <p class="claim">A computer can find the cars in a highway video without ever being told what a car is.</p>
+        <p class="meta">UBC coursework · September to December 2025</p>
+      </header>
+      <div class="two cars">
+        <div class="wipe" id="wipe">
+          <canvas id="road" width="448" height="448" aria-hidden="true"></canvas>
+          <span class="tag l">Video</span><span class="tag r">Cars found</span>
+          <i class="bar" aria-hidden="true"></i>
+          <input type="range" id="wipe-r" min="0" max="100" value="50" aria-label="Drag between the highway video and the cars the model found">
+        </div>
+        <div class="proof">
+          <h4>Drag to see what the model found</h4>
+          <ol class="how">
+            <li>PCA learns what all the frames share, which is the road.</li>
+            <li>It redraws each frame from that alone. The road comes back, the cars don't.</li>
+            <li>Whatever is left over is a moving car, shown in pink. Shadows move too, so they get caught as well.</li>
+          </ol>
+          <p class="note">Real output from the project's code on a 64 by 64 pixel video.</p>
+          <p class="env">Proof.</p>
+          <p>Implemented the loss and gradients for Robust PCA in Python and ran it on 440 highway frames. Ordinary PCA squares its errors, so cars smear into the road it learns. An L1 loss treats them as outliers instead, and the cars come out cleaner. <span class="qed">∎</span></p>
+          <p class="formula"><span class="math" data-tex="\min_{Z,\,W}\ \sum_{i,j}\,\bigl|(ZW)_{ij}-X_{ij}\bigr|">min over Z, W of Σ |(ZW)ᵢⱼ − Xᵢⱼ|</span></p>
+        </div>
+      </div>
+    </article>
+
+    <article class="thm" id="pickup">
+      <header>
+        <p class="env">Theorem 5 <span>(Pickup UBC club website)</span></p>
+        <p class="claim">Picking up trash can feel like levelling up.</p>
+        <p class="meta">Developer · May 2026 to now · <a href="https://ggboss101.github.io/PickupUBC/">live site</a> · <a href="https://github.com/GGBoss101/PickupUBC">source</a></p>
+      </header>
+      <div class="two wide">
+        <div class="proof">
+          <p class="env">Proof.</p>
+          <ul>
+            <li>Built and deployed the club's website with React, Vite and React Router on GitHub Pages.</li>
+            <li>Added a Chart.js dashboard of cleanup impact stats, in a responsive pixel-art theme with custom sprites and cursors. <span class="qed">∎</span></li>
+          </ul>
+          <p class="tags"><span>React</span><span>Vite</span><span>Chart.js</span><span>GitHub Pages</span></p>
+        </div>
+        <figure class="browser shot"><div class="bar"><i></i><i></i><i></i><span>ggboss101.github.io/PickupUBC</span></div><img src="assets/pickup-home.jpg" alt="The Pickup UBC website: a pixel-art night scene with a retro TV and Press Start button" loading="lazy"></figure>
+      </div>
+      <div class="toy yard" id="yard">
+        <i class="day"></i><img class="sun" id="yd-sun" alt="">
+        <div id="yd-grow" aria-hidden="true"></div>
+        <i class="lawn"></i>
+        <img class="bin" id="yd-bin" src="assets/pickup-bin-green.webp" alt="">
+        <div id="yd-bags"></div>
+        <div class="yard-top">
+          <div><h4 id="yd-say" aria-live="polite">Tap the trash!</h4><p id="yd-sub">Clean up and see what grows back.</p></div>
+          <div class="xp" aria-hidden="true"><i id="yd-xp"></i></div>
+        </div>
+        <div class="win"><img src="assets/pickup-level-up.webp" alt="Level up, achieved"><button type="button" class="go" id="yd-again">Play again</button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band dark" id="skills">
+  <div class="wrap">
+    <h2 class="sec">Skills</h2>
+    <div class="sets" id="sets"></div>
+  </div>
+</section>
+
+<footer class="band contact" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>Get in touch</h2>
+      <p>I'm open to job opportunities. You can reach me on LinkedIn.</p>
+    </div>
+    <div class="cta end">
+      <a class="btn solid" href="https://linkedin.com/in/dhairya-chopra-45a028284">LinkedIn</a>
+      <a class="btn" href="https://github.com/GGBoss101">GitHub</a>
+    </div>
+  </div>
+  <p class="foot wrap">© 2026 Dhairya Chopra. The top of this page is a live plot of a complex function, drawn on your graphics card.</p>
+</footer>
+
+<dialog id="lb" aria-label="Screenshot"><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></dialog>
+
+<script src="main.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js" id="js-math" defer></script>
+</body>
+</html>
